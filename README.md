@@ -1,6 +1,6 @@
 # Hi, I'm Hamim
 
-I'm Hasibur Rahaman Hamim, a Computer Science student at the University of Wollongong with a cyber security major. I'm looking for graduate software, IT support and systems roles in Wollongong or Sydney, and I bring a security mindset to all three.
+I'm Hasibur Rahaman Hamim, a Computer Science student at the University of Wollongong with a cyber security major. I'm looking for junior cyber security, graduate software, IT support and systems roles in Wollongong or Sydney.
 
 Portfolio: https://hasibur-rahaman-hamim.vercel.app
 
@@ -18,8 +18,8 @@ Portfolio: https://hasibur-rahaman-hamim.vercel.app
 ## Projects from my degree
 
 - [ARP cache poisoning detector](https://github.com/hamimabbu/arp-poisoning-detector) (Python and Scapy): started as a six-person group assignment and tested in a Kali lab with Wireshark. My cleaned-up copy adds a capture-file mode, a log option and 14 unit tests that run on Windows and Linux in GitHub Actions.
-- TalentMatch Pro: a recruitment platform with Node.js, Express, SQLite, JWT login, role-based access and typo-tolerant search. Team project.
-- Online retail system (in progress): Java, Spring Boot and Apache Kafka microservices. I own the Product and Inventory services.
+- TalentMatch Pro: a recruitment platform with Node.js, Express, SQLite, JWT login, role-based access and typo-tolerant search. Team project. My part was the backend commits and the integrations.
+- Online retail system (team of three, finished October 2026): Java, Spring Boot and Apache Kafka microservices. I own the Product and Inventory services.
 - Loan default prediction: Apache Spark MLlib and TensorFlow on the LendingClub dataset.
 
 Some of the team projects are in private repositories.
